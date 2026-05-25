@@ -1,0 +1,102 @@
+/* src/carrito/CarritoApp.css */
+.carrito-app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filtros input, .filtros select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.tarjeta-producto {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.producto-imagen {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.tarjeta-producto button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.tarjeta-producto button:hover {
+  background-color: #0056b3;
+}
+
+.carrito-seccion {
+  border-top: 2px solid #ddd;
+  padding-top: 20px;
+}
+
+.item-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+}
+
+.item-carrito .acciones {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.item-carrito button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.item-carrito .eliminar {
+  background-color: #dc3545;
+}
+
+.resumen-carrito {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  text-align: right;
+}
+
+.total {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #007bff;
+}
